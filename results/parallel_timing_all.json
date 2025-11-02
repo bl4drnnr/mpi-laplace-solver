@@ -1,0 +1,189 @@
+{
+  "method": "jacobi_mpi",
+  "grid_sizes": [
+    128,
+    256,
+    512,
+    1024
+  ],
+  "process_counts": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    24,
+    32,
+    48
+  ],
+  "results": {
+    "1024": {
+      "1": {
+        "time": 2565.134599149227,
+        "iterations": 200000,
+        "converged": false
+      },
+      "16": {
+        "time": 176.35796636343002,
+        "iterations": 200000,
+        "converged": false
+      },
+      "2": {
+        "time": 1250.7024906426668,
+        "iterations": 200000,
+        "converged": false
+      },
+      "24": {
+        "time": 111.09906452894211,
+        "iterations": 200000,
+        "converged": false
+      },
+      "32": {
+        "time": 100.97198418527842,
+        "iterations": 200000,
+        "converged": false
+      },
+      "4": {
+        "time": 806.3004585653543,
+        "iterations": 200000,
+        "converged": false
+      },
+      "48": {
+        "time": 83.9435386955738,
+        "iterations": 200000,
+        "converged": false
+      },
+      "8": {
+        "time": 456.8210123181343,
+        "iterations": 200000,
+        "converged": false
+      }
+    },
+    "128": {
+      "1": {
+        "time": 1.8127318248152733,
+        "iterations": 10319,
+        "converged": true
+      },
+      "16": {
+        "time": 1.9515037313103676,
+        "iterations": 10319,
+        "converged": true
+      },
+      "2": {
+        "time": 1.5227389708161354,
+        "iterations": 10319,
+        "converged": true
+      },
+      "24": {
+        "time": 2.0166363418102264,
+        "iterations": 10319,
+        "converged": true
+      },
+      "32": {
+        "time": 2.450056366622448,
+        "iterations": 10319,
+        "converged": true
+      },
+      "4": {
+        "time": 1.5490544810891151,
+        "iterations": 10319,
+        "converged": true
+      },
+      "48": {
+        "time": 2.5866993814706802,
+        "iterations": 10319,
+        "converged": true
+      },
+      "8": {
+        "time": 1.6711400374770164,
+        "iterations": 10319,
+        "converged": true
+      }
+    },
+    "256": {
+      "1": {
+        "time": 20.476534195244312,
+        "iterations": 36025,
+        "converged": true
+      },
+      "16": {
+        "time": 7.441549986600876,
+        "iterations": 36025,
+        "converged": true
+      },
+      "2": {
+        "time": 11.7271913215518,
+        "iterations": 36025,
+        "converged": true
+      },
+      "24": {
+        "time": 7.672101363539696,
+        "iterations": 36025,
+        "converged": true
+      },
+      "32": {
+        "time": 8.710098579525948,
+        "iterations": 36025,
+        "converged": true
+      },
+      "4": {
+        "time": 8.421250991523266,
+        "iterations": 36025,
+        "converged": true
+      },
+      "48": {
+        "time": 9.94087302684784,
+        "iterations": 36025,
+        "converged": true
+      },
+      "8": {
+        "time": 7.121874898672104,
+        "iterations": 36025,
+        "converged": true
+      }
+    },
+    "512": {
+      "1": {
+        "time": 344.4548394382,
+        "iterations": 123211,
+        "converged": true
+      },
+      "16": {
+        "time": 34.99339693784714,
+        "iterations": 123211,
+        "converged": true
+      },
+      "2": {
+        "time": 251.8524649515748,
+        "iterations": 123211,
+        "converged": true
+      },
+      "24": {
+        "time": 32.93902216106653,
+        "iterations": 123211,
+        "converged": true
+      },
+      "32": {
+        "time": 36.61335303634405,
+        "iterations": 123211,
+        "converged": true
+      },
+      "4": {
+        "time": 76.99074409157038,
+        "iterations": 123211,
+        "converged": true
+      },
+      "48": {
+        "time": 35.47974245250225,
+        "iterations": 123211,
+        "converged": true
+      },
+      "8": {
+        "time": 47.90410562604666,
+        "iterations": 123211,
+        "converged": true
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "method": "jacobi_sequential",
+  "tolerance": 1e-06,
+  "V0": 100.0,
+  "inner_ratio": 0.3,
+  "results": {
+    "128": {
+      "iterations": 10319,
+      "time": 57.58286213874817,
+      "converged": true
+    },
+    "256": {
+      "iterations": 36025,
+      "time": 812.5795850753784,
+      "converged": true
+    },
+    "512": {
+      "iterations": 100000,
+      "time": 9699.278188943863,
+      "converged": false
+    },
+    "1024": {
+      "iterations": 100000,
+      "time": 38813.55990600586,
+      "converged": false
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "method": "jacobi_mpi",
+  "N": 128,
+  "processes": 24,
+  "iterations": 10319,
+  "time": 2.0166363418102264,
+  "converged": true
+}

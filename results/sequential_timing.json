@@ -1,0 +1,34 @@
+{
+  "method": "jacobi_sequential",
+  "tolerance": 1e-06,
+  "max_iterations": 200000,
+  "V0": 100.0,
+  "inner_ratio": 0.3,
+  "vectorized": true,
+  "results": {
+    "128": {
+      "iterations": 10319,
+      "time": 0.6085224151611328,
+      "converged": true,
+      "final_max_diff": 9.997580150411522e-07
+    },
+    "256": {
+      "iterations": 36025,
+      "time": 7.180032014846802,
+      "converged": true,
+      "final_max_diff": 9.99870373163958e-07
+    },
+    "512": {
+      "iterations": 123211,
+      "time": 92.93699502944946,
+      "converged": true,
+      "final_max_diff": 9.999637100577274e-07
+    },
+    "1024": {
+      "iterations": 200000,
+      "time": 653.6769211292267,
+      "converged": false,
+      "final_max_diff": 3.02148156521298e-05
+    }
+  }
+}
